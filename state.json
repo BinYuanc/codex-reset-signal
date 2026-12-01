@@ -3,12 +3,40 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2125853628250599730",
-  "lastCheckedAt": "2026-11-30T22:23:19.366Z",
-  "lastSuccessAt": "2026-11-30T22:23:19.366Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 748,
+  "sinceId": "2127649979397525698",
+  "lastCheckedAt": "2026-12-01T11:01:05.465Z",
+  "lastSuccessAt": "2026-12-01T11:01:05.465Z",
+  "lastRunStatus": "checked-9-posts",
+  "postsScanned": 757,
   "matches": [
+    {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "canonicalId": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "createdAt": "2026-12-01T06:13:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "media": [],
+      "detectedAt": "2026-12-01T11:01:05.465Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-01T11:01:05.470Z"
+    },
     {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
       "id": "2125784147889393806",
@@ -562,33 +590,6 @@
         }
       ],
       "notifiedAt": "2026-10-06T21:12:29.362Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "57d0a1b4fe4b21e48d44e65af02de747a6399d988694606b367b04bca8c38397",
-      "id": "2107577536779870210",
-      "text": "@The_Alex I do like giving resets",
-      "createdAt": "2026-10-06T21:03:36.000Z",
-      "url": "https://x.com/thsottiaux/status/2107577536779870210",
-      "media": [],
-      "detectedAt": "2026-10-06T21:07:33.408Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@The_Alex I do like giving resets",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@The_Alex I do like giving resets",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-06T21:07:33.413Z",
       "channels": [
         "github-actions"
       ]
@@ -1343,15 +1344,24 @@
     "2125678021848019454": "241bf0287807ad5cebd0718ce24f7869214d31d0c8d02514dfa2961e41bb6f39",
     "2125678401541583217": "0829acaa1a3b5193bca7777d0227ced577149ceb5bdd069d265ae4d084b3ca0b",
     "2125784147889393806": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
-    "2125853628250599730": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2"
+    "2125853628250599730": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2",
+    "2127630384460668973": "3786ae5c794d75988cc73604a92f98c57d6e3e3c1675bd101664466e7c1249ff",
+    "2127631076126507144": "4b5209eec5946f083a6f940a1fac27d2ba8554a96ed00ebf7473486b663524fa",
+    "2127631427714113678": "6d478119a6e51b4b4ba9cf40d332fd00a105b17bad262fc43dfba4a776466e58",
+    "2127631648766488900": "aa5ba1e795f6070c60f668ad7aa98cdcd8fc76c9598d20b0878420e407cbebf9",
+    "2127632122823549130": "77aba54b19e97fa6b73767eabaafc38fec63ef032a9b9004cf7a08efaa35b423",
+    "2127647342405054646": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+    "2127649228642279840": "c3518bee8020c5155fca23e6ec12099465ae9462625b27436774a0f6461c4476",
+    "2127649353124954552": "64fc24d2858875e22ce1542bc2238cccb48dc121271960ff321276724c9a1af0",
+    "2127649979397525698": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2125853628250599730",
-    "canonicalId": "2125853628250599730",
-    "text": "Banked reset is online",
-    "createdAt": "2026-11-26T07:26:16.000Z",
-    "url": "https://x.com/thsottiaux/status/2125853628250599730",
+    "id": "2127649979397525698",
+    "canonicalId": "2127649979397525698",
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "createdAt": "2026-12-01T06:24:19.000Z",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
     "media": []
   }
 }

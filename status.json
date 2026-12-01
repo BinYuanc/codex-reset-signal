@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T22:23:19.373Z",
+  "updatedAt": "2026-12-01T11:01:05.483Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-11-30T22:23:19.366Z",
-    "lastSuccessAt": "2026-11-30T22:23:19.366Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-01T11:01:05.465Z",
+    "lastSuccessAt": "2026-12-01T11:01:05.465Z",
+    "lastRunStatus": "checked-9-posts"
   },
   "latestObservedPost": {
-    "id": "2125853628250599730",
-    "text": "Banked reset is online",
-    "url": "https://x.com/thsottiaux/status/2125853628250599730",
-    "postCreatedAt": "2026-11-26T07:26:16.000Z"
+    "id": "2127649979397525698",
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "postCreatedAt": "2026-12-01T06:24:19.000Z"
   },
   "latest": {
     "reset": {
-      "version": "b67fd59b479a6010d7bf14dcd27b877ed837898b135d1997697b6e882227239e",
-      "id": "2109812360596865224",
-      "text": "Global reset landing by EOD PST time. Enjoy",
-      "url": "https://x.com/thsottiaux/status/2109812360596865224",
-      "postCreatedAt": "2026-10-13T01:03:59.000Z",
-      "detectedAt": "2026-10-13T01:07:25.822Z",
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-01T11:01:05.465Z",
       "events": [
         {
           "type": "reset",
           "status": "announced",
-          "evidence": "Global reset landing by EOD PST time",
+          "evidence": "Global reset tomorrow around 4pm PST",
           "time": {
             "kind": "unknown",
             "start": null,
             "end": null,
-            "evidence": "Global reset landing by EOD PST time",
-            "note": "原文没有可确定的时间"
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
           }
         }
       ],
@@ -67,6 +67,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-01T11:01:05.465Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
       "id": "2125784147889393806",
@@ -552,30 +576,6 @@
             "start": null,
             "end": null,
             "evidence": "Four updates or a reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "57d0a1b4fe4b21e48d44e65af02de747a6399d988694606b367b04bca8c38397",
-      "id": "2107577536779870210",
-      "text": "@The_Alex I do like giving resets",
-      "url": "https://x.com/thsottiaux/status/2107577536779870210",
-      "postCreatedAt": "2026-10-06T21:03:36.000Z",
-      "detectedAt": "2026-10-06T21:07:33.408Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@The_Alex I do like giving resets",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@The_Alex I do like giving resets",
             "note": "未形成明确的重置承诺或完成确认"
           }
         }
