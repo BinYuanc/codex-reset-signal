@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:01:05.483Z",
+  "updatedAt": "2026-12-02T08:45:09.379Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-01T11:01:05.465Z",
-    "lastSuccessAt": "2026-12-01T11:01:05.465Z",
-    "lastRunStatus": "checked-9-posts"
+    "lastCheckedAt": "2026-12-02T08:45:09.374Z",
+    "lastSuccessAt": "2026-12-02T08:45:09.374Z",
+    "lastRunStatus": "checked-5-posts"
   },
   "latestObservedPost": {
-    "id": "2127649979397525698",
-    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-    "url": "https://x.com/thsottiaux/status/2127649979397525698",
-    "postCreatedAt": "2026-12-01T06:24:19.000Z"
+    "id": "2128040464645542323",
+    "text": "@_samirism wonder where this one is going",
+    "url": "https://x.com/thsottiaux/status/2128040464645542323",
+    "postCreatedAt": "2026-12-02T08:15:58.000Z"
   },
   "latest": {
     "reset": {
