@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T08:45:09.379Z",
+  "updatedAt": "2026-12-03T10:43:14.368Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-02T08:45:09.374Z",
-    "lastSuccessAt": "2026-12-02T08:45:09.374Z",
-    "lastRunStatus": "checked-5-posts"
+    "lastCheckedAt": "2026-12-03T10:43:14.355Z",
+    "lastSuccessAt": "2026-12-03T10:43:14.355Z",
+    "lastRunStatus": "checked-7-posts"
   },
   "latestObservedPost": {
-    "id": "2128040464645542323",
-    "text": "@_samirism wonder where this one is going",
-    "url": "https://x.com/thsottiaux/status/2128040464645542323",
-    "postCreatedAt": "2026-12-02T08:15:58.000Z"
+    "id": "2128395632465576043",
+    "text": "My dot just confirmed that the reset is done",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
+    "postCreatedAt": "2026-12-03T07:47:17.000Z"
   },
   "latest": {
     "reset": {
-      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
-      "id": "2127647342405054646",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "postCreatedAt": "2026-12-01T06:13:50.000Z",
-      "detectedAt": "2026-12-01T11:01:05.465Z",
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-03T10:43:14.355Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset tomorrow around 4pm PST",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
             "end": null,
-            "evidence": "Global reset tomorrow around 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
           }
         }
       ],
@@ -67,6 +67,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-03T10:43:14.355Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
+            "end": null,
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
       "id": "2127647342405054646",
@@ -552,30 +576,6 @@
             "start": null,
             "end": null,
             "evidence": "the reset has been processed",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "85892387eb9ff7a95c526efcebe49b7e7ad48687dd700357c70170e063af22d3",
-      "id": "2107578625419866469",
-      "text": "Four updates or a reset. Or both. How was day 2.",
-      "url": "https://x.com/thsottiaux/status/2107578625419866469",
-      "postCreatedAt": "2026-10-06T21:07:55.000Z",
-      "detectedAt": "2026-10-06T21:12:29.355Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Four updates or a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Four updates or a reset",
             "note": "未形成明确的重置承诺或完成确认"
           }
         }
