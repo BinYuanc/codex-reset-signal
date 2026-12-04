@@ -3,16 +3,15 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2128395632465576043",
-  "lastCheckedAt": "2026-12-03T10:43:14.355Z",
-  "lastSuccessAt": "2026-12-03T10:43:14.355Z",
-  "lastRunStatus": "checked-7-posts",
-  "postsScanned": 769,
+  "sinceId": "2128746424276001085",
+  "lastCheckedAt": "2026-12-04T07:15:42.819Z",
+  "lastSuccessAt": "2026-12-04T07:15:42.819Z",
+  "lastRunStatus": "checked-3-posts",
+  "postsScanned": 772,
   "matches": [
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
-      "canonicalId": "2128395632465576043",
       "text": "My dot just confirmed that the reset is done",
       "createdAt": "2026-12-03T07:47:17.000Z",
       "url": "https://x.com/thsottiaux/status/2128395632465576043",
@@ -32,10 +31,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-03T10:43:14.360Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-03T10:43:14.360Z"
+      ]
     },
     {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
@@ -1365,15 +1364,18 @@
     "2128238343527989714": "72ab61dcdd9c88e8b66b2d6571375d81d62c4a59019b280950630e9aa7715ec3",
     "2128316342713385357": "fb41b993da1a9d8216202b597d0e73527080e19edd1ef717c47fa5a8c571db95",
     "2128319517700841793": "d9c42d8a0d1f00d19c742e67ede450d65b28d2c769572684088ec737b024244f",
-    "2128395632465576043": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf"
+    "2128395632465576043": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+    "2128684220033929593": "a92feece45a260fef618d15d58edd2013b0584d608451bc9cdf99218bc07f952",
+    "2128718792188703039": "9f61b5b22ffa754eafd22c349a3ca2806fa7993da85f6f16b90db429aed17f0f",
+    "2128746424276001085": "269a818ed0fa4be04a810e2a1d146a460ff392dd0778286bf6587662b15073de"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2128395632465576043",
-    "canonicalId": "2128395632465576043",
-    "text": "My dot just confirmed that the reset is done",
-    "createdAt": "2026-12-03T07:47:17.000Z",
-    "url": "https://x.com/thsottiaux/status/2128395632465576043",
+    "id": "2128746424276001085",
+    "canonicalId": "2128746424276001085",
+    "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
+    "createdAt": "2026-12-04T07:01:12.000Z",
+    "url": "https://x.com/thsottiaux/status/2128746424276001085",
     "media": []
   }
 }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T10:43:14.368Z",
+  "updatedAt": "2026-12-04T07:15:42.828Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-03T10:43:14.355Z",
-    "lastSuccessAt": "2026-12-03T10:43:14.355Z",
-    "lastRunStatus": "checked-7-posts"
+    "lastCheckedAt": "2026-12-04T07:15:42.819Z",
+    "lastSuccessAt": "2026-12-04T07:15:42.819Z",
+    "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2128395632465576043",
-    "text": "My dot just confirmed that the reset is done",
-    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-    "postCreatedAt": "2026-12-03T07:47:17.000Z"
+    "id": "2128746424276001085",
+    "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
+    "url": "https://x.com/thsottiaux/status/2128746424276001085",
+    "postCreatedAt": "2026-12-04T07:01:12.000Z"
   },
   "latest": {
     "reset": {
