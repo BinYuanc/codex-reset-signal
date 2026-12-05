@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2128746424276001085",
-  "lastCheckedAt": "2026-12-05T04:15:23.184Z",
-  "lastSuccessAt": "2026-12-05T04:15:23.184Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 772,
+  "sinceId": "2129127328727101543",
+  "lastCheckedAt": "2026-12-05T13:26:06.603Z",
+  "lastSuccessAt": "2026-12-05T13:26:06.603Z",
+  "lastRunStatus": "checked-2-posts",
+  "postsScanned": 774,
   "matches": [
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
@@ -1367,15 +1367,17 @@
     "2128395632465576043": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
     "2128684220033929593": "a92feece45a260fef618d15d58edd2013b0584d608451bc9cdf99218bc07f952",
     "2128718792188703039": "9f61b5b22ffa754eafd22c349a3ca2806fa7993da85f6f16b90db429aed17f0f",
-    "2128746424276001085": "269a818ed0fa4be04a810e2a1d146a460ff392dd0778286bf6587662b15073de"
+    "2128746424276001085": "269a818ed0fa4be04a810e2a1d146a460ff392dd0778286bf6587662b15073de",
+    "2129126998606024901": "07d0324e209b8e3ba1c4c73d861f0361a033037e993457a6963f9df2e301007d",
+    "2129127328727101543": "a4bb590ce54c1670c1fba1a6ece79139d4f7011616511c2ac92526b046bc4a99"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2128746424276001085",
-    "canonicalId": "2128746424276001085",
-    "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
-    "createdAt": "2026-12-04T07:01:12.000Z",
-    "url": "https://x.com/thsottiaux/status/2128746424276001085",
+    "id": "2129127328727101543",
+    "canonicalId": "2129127328727101543",
+    "text": "@AnthropicAI @merettm Everyone liked this",
+    "createdAt": "2026-12-05T08:14:47.000Z",
+    "url": "https://x.com/thsottiaux/status/2129127328727101543",
     "media": []
   }
 }

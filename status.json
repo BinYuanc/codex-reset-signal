@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:15:23.190Z",
+  "updatedAt": "2026-12-05T13:26:06.608Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-05T04:15:23.184Z",
-    "lastSuccessAt": "2026-12-05T04:15:23.184Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-05T13:26:06.603Z",
+    "lastSuccessAt": "2026-12-05T13:26:06.603Z",
+    "lastRunStatus": "checked-2-posts"
   },
   "latestObservedPost": {
-    "id": "2128746424276001085",
-    "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
-    "url": "https://x.com/thsottiaux/status/2128746424276001085",
-    "postCreatedAt": "2026-12-04T07:01:12.000Z"
+    "id": "2129127328727101543",
+    "text": "@AnthropicAI @merettm Everyone liked this",
+    "url": "https://x.com/thsottiaux/status/2129127328727101543",
+    "postCreatedAt": "2026-12-05T08:14:47.000Z"
   },
   "latest": {
     "reset": {
