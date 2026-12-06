@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T02:29:36.418Z",
+  "updatedAt": "2026-12-06T10:45:17.099Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-06T02:29:36.410Z",
-    "lastSuccessAt": "2026-12-06T02:29:36.410Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-06T10:45:17.093Z",
+    "lastSuccessAt": "2026-12-06T10:45:17.093Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2129127328727101543",
-    "text": "@AnthropicAI @merettm Everyone liked this",
-    "url": "https://x.com/thsottiaux/status/2129127328727101543",
-    "postCreatedAt": "2026-12-05T08:14:47.000Z"
+    "id": "2129481549313970616",
+    "text": "@mark_k @OpenAI Hi",
+    "url": "https://x.com/thsottiaux/status/2129481549313970616",
+    "postCreatedAt": "2026-12-06T07:42:19.000Z"
   },
   "latest": {
     "reset": {
