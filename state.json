@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2129481549313970616",
-  "lastCheckedAt": "2026-12-07T22:45:25.198Z",
-  "lastSuccessAt": "2026-12-07T22:45:25.198Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 778,
+  "sinceId": "2130209164953841732",
+  "lastCheckedAt": "2026-12-08T07:54:42.281Z",
+  "lastSuccessAt": "2026-12-08T07:54:42.281Z",
+  "lastRunStatus": "checked-2-posts",
+  "postsScanned": 780,
   "matches": [
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
@@ -1373,15 +1373,17 @@
     "2129471889466957865": "8e0dc1aca561c21a8e4e1acaa6091f32d97090de89e653c12d5994b840eb2c82",
     "2129471951475544275": "e4d4b64614ddf074a7c49e38aa18935e3e2146e7974a5a0dff63d84122abd14f",
     "2129475413533655211": "e6c1a3030a93508c6b1842071f134e34e97a50f4a48c140a4179cdfff5022991",
-    "2129481549313970616": "a9635b86adc5f1435181e08277daa153b4a283267d40a1d8476bb34eaaca0437"
+    "2129481549313970616": "a9635b86adc5f1435181e08277daa153b4a283267d40a1d8476bb34eaaca0437",
+    "2130208982250008624": "7c98bff7b9baf7d51ab274569a93e04980f65ad5dab49be1e63d1526a0a36625",
+    "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2129481549313970616",
-    "canonicalId": "2129481549313970616",
-    "text": "@mark_k @OpenAI Hi",
-    "createdAt": "2026-12-06T07:42:19.000Z",
-    "url": "https://x.com/thsottiaux/status/2129481549313970616",
+    "id": "2130209164953841732",
+    "canonicalId": "2130209164953841732",
+    "text": "Someone said \"big\" on slack, and I agree",
+    "createdAt": "2026-12-08T07:53:36.000Z",
+    "url": "https://x.com/thsottiaux/status/2130209164953841732",
     "media": []
   }
 }
