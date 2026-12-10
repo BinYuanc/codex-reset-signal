@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2130209164953841732",
-  "lastCheckedAt": "2026-12-09T18:18:56.150Z",
-  "lastSuccessAt": "2026-12-09T18:18:56.150Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 780,
+  "sinceId": "2130890565025968208",
+  "lastCheckedAt": "2026-12-10T07:42:43.827Z",
+  "lastSuccessAt": "2026-12-10T07:42:43.827Z",
+  "lastRunStatus": "checked-1-posts",
+  "postsScanned": 781,
   "matches": [
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
@@ -1375,15 +1375,16 @@
     "2129475413533655211": "e6c1a3030a93508c6b1842071f134e34e97a50f4a48c140a4179cdfff5022991",
     "2129481549313970616": "a9635b86adc5f1435181e08277daa153b4a283267d40a1d8476bb34eaaca0437",
     "2130208982250008624": "7c98bff7b9baf7d51ab274569a93e04980f65ad5dab49be1e63d1526a0a36625",
-    "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852"
+    "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852",
+    "2130890565025968208": "65411b9443626225e7b92b1a46d47958118a0e4d5e55a4fcb1f29711150279ab"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2130209164953841732",
-    "canonicalId": "2130209164953841732",
-    "text": "Someone said \"big\" on slack, and I agree",
-    "createdAt": "2026-12-08T07:53:36.000Z",
-    "url": "https://x.com/thsottiaux/status/2130209164953841732",
+    "id": "2130890565025968208",
+    "canonicalId": "2130890565025968208",
+    "text": "@utsav_sha @OpenAI Welcome!!",
+    "createdAt": "2026-12-10T05:01:15.000Z",
+    "url": "https://x.com/thsottiaux/status/2130890565025968208",
     "media": []
   }
 }
