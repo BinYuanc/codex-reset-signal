@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:53:58.760Z",
+  "updatedAt": "2026-12-12T23:30:30.464Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-12T07:53:58.738Z",
-    "lastSuccessAt": "2026-12-12T07:53:58.738Z",
-    "lastRunStatus": "checked-23-posts"
+    "lastCheckedAt": "2026-12-12T23:30:30.454Z",
+    "lastSuccessAt": "2026-12-12T23:30:30.454Z",
+    "lastRunStatus": "checked-20-posts"
   },
   "latestObservedPost": {
-    "id": "2131634402371518654",
-    "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
-    "url": "https://x.com/thsottiaux/status/2131634402371518654",
-    "postCreatedAt": "2026-12-12T06:17:00.000Z"
+    "id": "2131869234397696476",
+    "text": "Speeds are back within target. Go wild.",
+    "url": "https://x.com/thsottiaux/status/2131869234397696476",
+    "postCreatedAt": "2026-12-12T21:50:08.000Z"
   },
   "latest": {
     "reset": {
