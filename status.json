@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T15:50:45.009Z",
+  "updatedAt": "2026-12-12T07:53:58.760Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-11T15:50:44.999Z",
-    "lastSuccessAt": "2026-12-11T15:50:44.999Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-12T07:53:58.738Z",
+    "lastSuccessAt": "2026-12-12T07:53:58.738Z",
+    "lastRunStatus": "checked-23-posts"
   },
   "latestObservedPost": {
-    "id": "2131157105940038072",
-    "text": "What else should we improvel?",
-    "url": "https://x.com/thsottiaux/status/2131157105940038072",
-    "postCreatedAt": "2026-12-10T22:40:23.000Z"
+    "id": "2131634402371518654",
+    "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+    "url": "https://x.com/thsottiaux/status/2131634402371518654",
+    "postCreatedAt": "2026-12-12T06:17:00.000Z"
   },
   "latest": {
     "reset": {
-      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
-      "id": "2128395632465576043",
-      "text": "My dot just confirmed that the reset is done",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "postCreatedAt": "2026-12-03T07:47:17.000Z",
-      "detectedAt": "2026-12-03T10:43:14.355Z",
+      "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
+      "id": "2131602423676641488",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "postCreatedAt": "2026-12-12T04:09:55.000Z",
+      "detectedAt": "2026-12-12T07:53:58.737Z",
       "events": [
         {
           "type": "reset",
           "status": "completed",
-          "evidence": "My dot just confirmed that the reset is done",
+          "evidence": "Reset landed",
           "time": {
             "kind": "observed",
-            "start": "2026-12-03T07:47:17.000Z",
+            "start": "2026-12-12T04:09:55.000Z",
             "end": null,
-            "evidence": "My dot just confirmed that the reset is done",
+            "evidence": "Reset landed",
             "note": "使用公告发布时间；不代表账户实际到账时刻"
           }
         }
@@ -67,6 +67,53 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
+      "id": "2131602423676641488",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "postCreatedAt": "2026-12-12T04:09:55.000Z",
+      "detectedAt": "2026-12-12T07:53:58.737Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "Reset landed",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-12T04:09:55.000Z",
+            "end": null,
+            "evidence": "Reset landed",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
+    {
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postCreatedAt": "2026-12-11T21:00:18.000Z",
+      "detectedAt": "2026-12-12T07:53:58.579Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
@@ -504,78 +551,6 @@
             "start": null,
             "end": null,
             "evidence": "Day 6/ Reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "ecc7339da4eebb3dc39327664289521ad6dfb66f2129c71a7e50119a4ced0557",
-      "id": "2107913674593644711",
-      "text": "Day 3/\n\nThe big one is GPT-6 in Chat, but today is also a little celebration day with a new high of 40M active users across Codex and ChatGPT Work.\n\nLoading a banked reset in everyone's paid accounts. See you again tomorrow!",
-      "url": "https://x.com/thsottiaux/status/2107913674593644711",
-      "postCreatedAt": "2026-10-07T19:19:17.000Z",
-      "detectedAt": "2026-10-07T19:22:34.134Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Loading a banked reset in everyone's paid accounts",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Loading a banked reset in everyone's paid accounts",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "2f73d5d9fccb3a4eddab62adf9e52a79c2f89312d74d5f3da3190a909a0bb8cc",
-      "id": "2107676072871600470",
-      "text": "We shipped four things that were deemed good to great and some math proofs, but the vote is clear and the community demands a reset. I did calibrate it and it *seems* that the game is rigged in reset's favor, but such are the rules at the moment.\n\nTherefore ... the reset has been processed. Enjoy!",
-      "url": "https://x.com/thsottiaux/status/2107676072871600470",
-      "postCreatedAt": "2026-10-07T03:35:09.000Z",
-      "detectedAt": "2026-10-07T03:37:24.268Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "We shipped four things that were deemed good to great and some math proofs, but the vote is clear and the community demands a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "We shipped four things that were deemed good to great and some math proofs, but the vote is clear and the community demands a reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        },
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "I did calibrate it and it *seems* that the game is rigged in reset's favor, but such are the rules at the moment",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "I did calibrate it and it *seems* that the game is rigged in reset's favor, but such are the rules at the moment",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        },
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "the reset has been processed",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "the reset has been processed",
             "note": "未形成明确的重置承诺或完成确认"
           }
         }

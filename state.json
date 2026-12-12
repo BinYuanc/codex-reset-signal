@@ -3,12 +3,83 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2131157105940038072",
-  "lastCheckedAt": "2026-12-11T15:50:44.999Z",
-  "lastSuccessAt": "2026-12-11T15:50:44.999Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 783,
+  "sinceId": "2131634402371518654",
+  "lastCheckedAt": "2026-12-12T07:53:58.738Z",
+  "lastSuccessAt": "2026-12-12T07:53:58.738Z",
+  "lastRunStatus": "checked-23-posts",
+  "postsScanned": 806,
   "matches": [
+    {
+      "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
+      "id": "2131602423676641488",
+      "canonicalId": "2131602423676641488",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
+      "createdAt": "2026-12-12T04:09:55.000Z",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "media": [
+        {
+          "mediaKey": "2131602312133251072",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131602312133251072/vid/avc1/1920x1080/sUVl0M6YWMsZoZP5.mp4?tag=29",
+          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131602312133251072/img/emB2vOt5EBqcwRtz.jpg",
+          "altText": null
+        }
+      ],
+      "detectedAt": "2026-12-12T07:53:58.737Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "Reset landed",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-12T04:09:55.000Z",
+            "end": null,
+            "evidence": "Reset landed",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-12T07:53:58.752Z"
+    },
+    {
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "canonicalId": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "createdAt": "2026-12-11T21:00:18.000Z",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "media": [
+        {
+          "mediaKey": "2131493575963914240",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131493575963914240/vid/avc1/1080x1350/NkBbiS6jXaKNL3E6.mp4?tag=29",
+          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131493575963914240/img/gDs3hrRU27I-P7-Z.jpg",
+          "altText": null
+        }
+      ],
+      "detectedAt": "2026-12-12T07:53:58.579Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-12T07:53:58.744Z"
+    },
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
@@ -511,84 +582,6 @@
         }
       ],
       "notifiedAt": "2026-10-10T22:17:22.926Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "ecc7339da4eebb3dc39327664289521ad6dfb66f2129c71a7e50119a4ced0557",
-      "id": "2107913674593644711",
-      "text": "Day 3/\n\nThe big one is GPT-6 in Chat, but today is also a little celebration day with a new high of 40M active users across Codex and ChatGPT Work.\n\nLoading a banked reset in everyone's paid accounts. See you again tomorrow!",
-      "createdAt": "2026-10-07T19:19:17.000Z",
-      "url": "https://x.com/thsottiaux/status/2107913674593644711",
-      "media": [],
-      "detectedAt": "2026-10-07T19:22:34.134Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Loading a banked reset in everyone's paid accounts",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Loading a banked reset in everyone's paid accounts",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-07T19:22:34.139Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "2f73d5d9fccb3a4eddab62adf9e52a79c2f89312d74d5f3da3190a909a0bb8cc",
-      "id": "2107676072871600470",
-      "text": "We shipped four things that were deemed good to great and some math proofs, but the vote is clear and the community demands a reset. I did calibrate it and it *seems* that the game is rigged in reset's favor, but such are the rules at the moment.\n\nTherefore ... the reset has been processed. Enjoy!",
-      "createdAt": "2026-10-07T03:35:09.000Z",
-      "url": "https://x.com/thsottiaux/status/2107676072871600470",
-      "media": [],
-      "detectedAt": "2026-10-07T03:37:24.268Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "We shipped four things that were deemed good to great and some math proofs, but the vote is clear and the community demands a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "We shipped four things that were deemed good to great and some math proofs, but the vote is clear and the community demands a reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        },
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "I did calibrate it and it *seems* that the game is rigged in reset's favor, but such are the rules at the moment",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "I did calibrate it and it *seems* that the game is rigged in reset's favor, but such are the rules at the moment",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        },
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "the reset has been processed",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "the reset has been processed",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-07T03:37:24.271Z",
       "channels": [
         "github-actions"
       ]
@@ -1378,15 +1371,38 @@
     "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852",
     "2130890565025968208": "65411b9443626225e7b92b1a46d47958118a0e4d5e55a4fcb1f29711150279ab",
     "2131156698006159392": "e19be2ec82b9928a4f94bd7a6de0628cd161734f30ca6473ce94fede6137cdc5",
-    "2131157105940038072": "5520a2d7a464f1221f847645ae50350b6bb563bcb78669ef951aed83075d1f24"
+    "2131157105940038072": "5520a2d7a464f1221f847645ae50350b6bb563bcb78669ef951aed83075d1f24",
+    "2131466277340475622": "9bb025b575711e442d85fe9d693b677f37e2a0a4e1a06e14108547aef7ccf4f5",
+    "2131467464085262744": "cf8029f0a6cb843994e0fdcde51de3d54a7286bae768141d376c5bfad214819c",
+    "2131473806346813510": "2b3ea1de2f50c5d96e1713a9bf6ac7d4d1cb92fd98f7cd7c95135333e2127564",
+    "2131474038921089027": "580a1f4d0009a2ec95f7554e3071ef77c1d15699382c9dba08c2c84fb80b4761",
+    "2131476812819837302": "15c1024bd9ab2149f85c4f6cf9561e428e004d651a3e9e31aaac257ad05fbb0d",
+    "2131491465356619941": "6b54faca9ce1482a6fdee160b17ee8b33e5467d44f57dbf4d5ee69ec7be4382d",
+    "2131491903376175315": "638159076019c3627be564cb5169ce7ab4401606823d77a04b925fb45cd3ac3a",
+    "2131492392696250471": "4df3f600c9e735290be062d6bd898b16fd73098d525f0467a33dfecbaf002fb8",
+    "2131494304573215049": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+    "2131497046062571568": "936e860b969278716fb62f1519ac710ea8e7848ad61dc86a816ca18910b0b1ce",
+    "2131497679494726013": "9c1ded173333e546ab242a553a2f7de0163d9e0cb7d9a5d48eeabb8395618dd9",
+    "2131498097675243777": "e08c30c59277d84efbb1579e43502260a7df4aee042447c3f1fb5cc65ff59c0a",
+    "2131545206873030812": "062453bfbec152b5931795df5fc93b9db17884180abd7d7fbe0817d4357d2b8e",
+    "2131549316649214340": "143b145be42c34c55522b9d6aab4589df65359dff6fbcb820e6ae9d26e8ee9c9",
+    "2131549443787001867": "f2a6b80e2f21d079a2ffca6f483830eff32cab8013fac0cddec11e8fda97081e",
+    "2131575519003165157": "aabe5f688fd1fc0dffcd9faec5cb6eaeb8774e6c00259b1fb70893934df9fc38",
+    "2131577990144569588": "556bf8d7cb623f5fd246dacdff32514001bc7ac14294ef4226c1c60fb3004ca3",
+    "2131602423676641488": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
+    "2131604665330745766": "9a0ac455fa99f20e842c01d30b1eb62bc1962001867a8afdc7de74ff0fd44e5e",
+    "2131605063332397160": "cbc3264e1a2892fac797dc454ad53e36b1bd79cf588d5ce2f2a5d08c4d8786c2",
+    "2131631435949961222": "636640773a5694511568e556ebc8dcf2f03a3aafc556bbe4220324ab2fcb2dc4",
+    "2131633993280053410": "852918e9495b2d89ec2b12ffc7c02aba1bc316a5202d32a65cc8bf0e8d56279a",
+    "2131634402371518654": "6b31256156d65e4b2c5bea17587fe494daf2b2a92bb118f0957ac4d63132a5be"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2131157105940038072",
-    "canonicalId": "2131157105940038072",
-    "text": "What else should we improvel?",
-    "createdAt": "2026-12-10T22:40:23.000Z",
-    "url": "https://x.com/thsottiaux/status/2131157105940038072",
+    "id": "2131634402371518654",
+    "canonicalId": "2131634402371518654",
+    "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+    "createdAt": "2026-12-12T06:17:00.000Z",
+    "url": "https://x.com/thsottiaux/status/2131634402371518654",
     "media": []
   }
 }
