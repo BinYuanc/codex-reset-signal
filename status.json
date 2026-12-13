@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T23:30:30.464Z",
+  "updatedAt": "2026-12-13T10:12:43.895Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-12T23:30:30.454Z",
-    "lastSuccessAt": "2026-12-12T23:30:30.454Z",
-    "lastRunStatus": "checked-20-posts"
+    "lastCheckedAt": "2026-12-13T10:12:43.837Z",
+    "lastSuccessAt": "2026-12-13T10:12:43.837Z",
+    "lastRunStatus": "checked-5-posts"
   },
   "latestObservedPost": {
-    "id": "2131869234397696476",
-    "text": "Speeds are back within target. Go wild.",
-    "url": "https://x.com/thsottiaux/status/2131869234397696476",
-    "postCreatedAt": "2026-12-12T21:50:08.000Z"
+    "id": "2131982894872789205",
+    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+    "url": "https://x.com/thsottiaux/status/2131982894872789205",
+    "postCreatedAt": "2026-12-13T05:21:47.000Z"
   },
   "latest": {
     "reset": {

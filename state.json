@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2131869234397696476",
-  "lastCheckedAt": "2026-12-12T23:30:30.454Z",
-  "lastSuccessAt": "2026-12-12T23:30:30.454Z",
-  "lastRunStatus": "checked-20-posts",
-  "postsScanned": 826,
+  "sinceId": "2131982894872789205",
+  "lastCheckedAt": "2026-12-13T10:12:43.837Z",
+  "lastSuccessAt": "2026-12-13T10:12:43.837Z",
+  "lastRunStatus": "checked-5-posts",
+  "postsScanned": 831,
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -1412,15 +1412,20 @@
     "2131855528116842838": "7d629c72867c0a85fbb937da4a15b51ec1c77d218faf69f4bf577f151ab34a7a",
     "2131857045674680493": "0e248d2148c855647daa7c2e489ea982009fa150e3ff18a95d847b8e66352ea6",
     "2131858253449744552": "455ac7d62161556faea64233b8e758440b555beb06dab14e955b03302c3836ad",
-    "2131869234397696476": "e0d85d98e520f69be805005a21866e05aee5b4e62aa0f5ffe963c27e24651d42"
+    "2131869234397696476": "e0d85d98e520f69be805005a21866e05aee5b4e62aa0f5ffe963c27e24651d42",
+    "2131894742476890201": "f6e938cdbcd615d6a5cc043f88890477a7ce1b7c82b24a7c4c0dec0bdb31a757",
+    "2131944016975696273": "f59abe1e466bbdae4a2866a7a29247a6564c012c534aeb850ae7226fcb46f1a5",
+    "2131976928626381096": "38f8e8c363be1cbaff9bbebb32fe20450946fdc0d0cca010bf717feda886014f",
+    "2131981965352116608": "ab68850ce52e9e0b2c01360ee96987149ebaad78b23dfb7585f009edba4cfb82",
+    "2131982894872789205": "0a87001870cf3431c5f77e1dc9e508ee4f29de5f5c3985b95263f06395b74ae1"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2131869234397696476",
-    "canonicalId": "2131869234397696476",
-    "text": "Speeds are back within target. Go wild.",
-    "createdAt": "2026-12-12T21:50:08.000Z",
-    "url": "https://x.com/thsottiaux/status/2131869234397696476",
+    "id": "2131982894872789205",
+    "canonicalId": "2131982894872789205",
+    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+    "createdAt": "2026-12-13T05:21:47.000Z",
+    "url": "https://x.com/thsottiaux/status/2131982894872789205",
     "media": []
   }
 }
