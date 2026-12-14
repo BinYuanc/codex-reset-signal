@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:55:53.106Z",
+  "updatedAt": "2026-12-14T16:47:54.407Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-14T01:55:53.094Z",
-    "lastSuccessAt": "2026-12-14T01:55:53.094Z",
-    "lastRunStatus": "checked-10-posts"
+    "lastCheckedAt": "2026-12-14T16:47:54.399Z",
+    "lastSuccessAt": "2026-12-14T16:47:54.399Z",
+    "lastRunStatus": "checked-7-posts"
   },
   "latestObservedPost": {
-    "id": "2132270030339580035",
-    "text": "Some fun things people said or tried https://t.co/NmoYpGS7jB",
-    "url": "https://x.com/thsottiaux/status/2132270030339580035",
-    "postCreatedAt": "2026-12-14T00:22:45.000Z"
+    "id": "2132383076655477167",
+    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+    "url": "https://x.com/thsottiaux/status/2132383076655477167",
+    "postCreatedAt": "2026-12-14T07:51:57.000Z"
   },
   "latest": {
     "reset": {
