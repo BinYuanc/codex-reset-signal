@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:47:54.407Z",
+  "updatedAt": "2026-12-15T13:04:07.054Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-14T16:47:54.399Z",
-    "lastSuccessAt": "2026-12-14T16:47:54.399Z",
-    "lastRunStatus": "checked-7-posts"
+    "lastCheckedAt": "2026-12-15T13:04:07.047Z",
+    "lastSuccessAt": "2026-12-15T13:04:07.047Z",
+    "lastRunStatus": "checked-20-posts"
   },
   "latestObservedPost": {
-    "id": "2132383076655477167",
-    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
-    "url": "https://x.com/thsottiaux/status/2132383076655477167",
-    "postCreatedAt": "2026-12-14T07:51:57.000Z"
+    "id": "2132596901283504283",
+    "text": "@signulll Fixed today with chat &amp; work merging",
+    "url": "https://x.com/thsottiaux/status/2132596901283504283",
+    "postCreatedAt": "2026-12-14T22:01:37.000Z"
   },
   "latest": {
     "reset": {
