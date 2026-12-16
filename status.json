@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T13:04:07.054Z",
+  "updatedAt": "2026-12-16T06:27:52.721Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-15T13:04:07.047Z",
-    "lastSuccessAt": "2026-12-15T13:04:07.047Z",
-    "lastRunStatus": "checked-20-posts"
+    "lastCheckedAt": "2026-12-16T06:27:52.709Z",
+    "lastSuccessAt": "2026-12-16T06:27:52.709Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2132596901283504283",
-    "text": "@signulll Fixed today with chat &amp; work merging",
-    "url": "https://x.com/thsottiaux/status/2132596901283504283",
-    "postCreatedAt": "2026-12-14T22:01:37.000Z"
+    "id": "2133034930909409477",
+    "text": "@Nonsolay Plot twist would be that top left is also a model",
+    "url": "https://x.com/thsottiaux/status/2133034930909409477",
+    "postCreatedAt": "2026-12-16T03:02:12.000Z"
   },
   "latest": {
     "reset": {
