@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2133735828254077216",
-  "lastCheckedAt": "2026-12-18T16:23:32.872Z",
-  "lastSuccessAt": "2026-12-18T16:23:32.872Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 880,
+  "sinceId": "2134015428137558171",
+  "lastCheckedAt": "2026-12-18T20:39:50.301Z",
+  "lastSuccessAt": "2026-12-18T20:39:50.301Z",
+  "lastRunStatus": "checked-6-posts",
+  "postsScanned": 886,
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -1466,15 +1466,21 @@
     "2133468245072163001": "c1ca6d22adc2c9098903719a31bbe50e1e47360f471dfbad9156d327fefc47fc",
     "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
     "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92",
-    "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51"
+    "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
+    "2134008577266188647": "23416aaa4655738d9f0da7d1373623f3dd4ff91e830df43e9c8f8cec7b6985d5",
+    "2134009075126161575": "60da76f90edabc0a7bdb28a4ad1acd53c98e339b12f007f1f857d75c292f6517",
+    "2134009320413020164": "3ba30f17bbf10dc5bf01cdd0d97888f36d35a4f9e258e5140792d9d0802c958f",
+    "2134010976093561292": "44987700a299571d888fa806913b4ce44fc1d787d9be36fd158f884d4c3b6b54",
+    "2134014569794417020": "f3ae366474d66b800c36cdb63315fd68b4c80a5b24c3d819993f89351c7320ff",
+    "2134015428137558171": "d1ce382edca1419319cff6bbd524247c0da23f4c79e85cb4701bab25bacbb488"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2133735828254077216",
-    "canonicalId": "2133735828254077216",
-    "text": "So many tokens, such little time",
-    "createdAt": "2026-12-18T01:27:19.000Z",
-    "url": "https://x.com/thsottiaux/status/2133735828254077216",
+    "id": "2134015428137558171",
+    "canonicalId": "2134015428137558171",
+    "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
+    "createdAt": "2026-12-18T19:58:20.000Z",
+    "url": "https://x.com/thsottiaux/status/2134015428137558171",
     "media": []
   }
 }
