@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2134177924639232227",
-  "lastCheckedAt": "2026-12-19T14:56:28.015Z",
-  "lastSuccessAt": "2026-12-19T14:56:28.015Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 891,
+  "sinceId": "2134403812685468082",
+  "lastCheckedAt": "2026-12-19T21:58:00.098Z",
+  "lastSuccessAt": "2026-12-19T21:58:00.098Z",
+  "lastRunStatus": "checked-3-posts",
+  "postsScanned": 894,
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -1477,15 +1477,18 @@
     "2134162240869916889": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
     "2134177160902721911": "fba938a54d8738ff31b9a8456582a91595e46f9d50844de161b4256d2e324b85",
     "2134177788513161531": "3c0ca42c586fc5f2c02b7559e377674f2600545617d4c82b24d688b5190511c4",
-    "2134177924639232227": "fcf5fbc20388766649cc719652d045cf9a0bf41e1c7d727664dad921d23146f4"
+    "2134177924639232227": "fcf5fbc20388766649cc719652d045cf9a0bf41e1c7d727664dad921d23146f4",
+    "2134354170841055365": "b4d4a2d3e3cc4ea275d91e887d4dd1f2643d50eebf2e2fca71ec0ffa415f3793",
+    "2134402533372358992": "fe1cebe5b25998a3f0df71fdd0612c7a5d26f475690d3cb9c25a8f297c7cf55e",
+    "2134403812685468082": "edb796e0b543483359cb132c1a16d2b836084367d298da6470a3a9baea86a90c"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2134177924639232227",
-    "canonicalId": "2134177924639232227",
-    "text": "@_samirism Fav update",
-    "createdAt": "2026-12-19T06:44:02.000Z",
-    "url": "https://x.com/thsottiaux/status/2134177924639232227",
+    "id": "2134403812685468082",
+    "canonicalId": "2134403812685468082",
+    "text": "@iambenslater @OpenAI ❤️",
+    "createdAt": "2026-12-19T21:41:38.000Z",
+    "url": "https://x.com/thsottiaux/status/2134403812685468082",
     "media": []
   }
 }
