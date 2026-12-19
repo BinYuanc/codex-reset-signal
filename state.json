@@ -4,15 +4,14 @@
   "keyword": "reset",
   "userId": "1953337039510003712",
   "sinceId": "2134177924639232227",
-  "lastCheckedAt": "2026-12-19T09:01:49.754Z",
-  "lastSuccessAt": "2026-12-19T09:01:49.754Z",
-  "lastRunStatus": "checked-5-posts",
+  "lastCheckedAt": "2026-12-19T14:56:28.015Z",
+  "lastSuccessAt": "2026-12-19T14:56:28.015Z",
+  "lastRunStatus": "checked-0-posts",
   "postsScanned": 891,
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
-      "canonicalId": "2134162240869916889",
       "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
       "createdAt": "2026-12-19T05:41:43.000Z",
       "url": "https://x.com/thsottiaux/status/2134162240869916889",
@@ -32,10 +31,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-19T09:01:49.758Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-19T09:01:49.758Z"
+      ]
     },
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
