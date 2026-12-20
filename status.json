@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:58:00.110Z",
+  "updatedAt": "2026-12-20T00:32:53.502Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T21:58:00.098Z",
-    "lastSuccessAt": "2026-12-19T21:58:00.098Z",
-    "lastRunStatus": "checked-3-posts"
+    "lastCheckedAt": "2026-12-20T00:32:53.455Z",
+    "lastSuccessAt": "2026-12-20T00:32:53.455Z",
+    "lastRunStatus": "checked-1-posts"
   },
   "latestObservedPost": {
-    "id": "2134403812685468082",
-    "text": "@iambenslater @OpenAI ❤️",
-    "url": "https://x.com/thsottiaux/status/2134403812685468082",
-    "postCreatedAt": "2026-12-19T21:41:38.000Z"
+    "id": "2134413765903069224",
+    "text": "Back to 100%. What will you do this weekend?",
+    "url": "https://x.com/thsottiaux/status/2134413765903069224",
+    "postCreatedAt": "2026-12-19T22:21:11.000Z"
   },
   "latest": {
     "reset": {
