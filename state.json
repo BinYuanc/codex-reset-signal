@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2134413765903069224",
-  "lastCheckedAt": "2026-12-20T00:32:53.455Z",
-  "lastSuccessAt": "2026-12-20T00:32:53.455Z",
-  "lastRunStatus": "checked-1-posts",
-  "postsScanned": 895,
+  "sinceId": "2134458442261926340",
+  "lastCheckedAt": "2026-12-20T05:33:57.812Z",
+  "lastSuccessAt": "2026-12-20T05:33:57.812Z",
+  "lastRunStatus": "checked-4-posts",
+  "postsScanned": 899,
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -1481,15 +1481,19 @@
     "2134354170841055365": "b4d4a2d3e3cc4ea275d91e887d4dd1f2643d50eebf2e2fca71ec0ffa415f3793",
     "2134402533372358992": "fe1cebe5b25998a3f0df71fdd0612c7a5d26f475690d3cb9c25a8f297c7cf55e",
     "2134403812685468082": "edb796e0b543483359cb132c1a16d2b836084367d298da6470a3a9baea86a90c",
-    "2134413765903069224": "49ced4523a0aeb4cab58e822c78596f308bc974e60275d607e6339d6ee80ab61"
+    "2134413765903069224": "49ced4523a0aeb4cab58e822c78596f308bc974e60275d607e6339d6ee80ab61",
+    "2134450547923259663": "3e0884cf6bb9b5abf3fd79f3b7a17c595837cc04cd92a949db2d4abba2232e68",
+    "2134450744753549321": "0bee28021dcd32e3f708624494ac1d71c9501f02a01143214e25e2917536829a",
+    "2134451829195063562": "04553165f3fd0509ce93c3a2e45b2e38887b727ad79d55895153fef9d8928eb3",
+    "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2134413765903069224",
-    "canonicalId": "2134413765903069224",
-    "text": "Back to 100%. What will you do this weekend?",
-    "createdAt": "2026-12-19T22:21:11.000Z",
-    "url": "https://x.com/thsottiaux/status/2134413765903069224",
+    "id": "2134458442261926340",
+    "canonicalId": "2134458442261926340",
+    "text": "@chrisalbon 🤐",
+    "createdAt": "2026-12-20T01:18:43.000Z",
+    "url": "https://x.com/thsottiaux/status/2134458442261926340",
     "media": []
   }
 }
