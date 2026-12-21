@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:59:10.220Z",
+  "updatedAt": "2026-12-21T08:36:24.047Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T01:59:10.209Z",
-    "lastSuccessAt": "2026-12-21T01:59:10.209Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-21T08:36:24.036Z",
+    "lastSuccessAt": "2026-12-21T08:36:24.036Z",
+    "lastRunStatus": "checked-2-posts"
   },
   "latestObservedPost": {
-    "id": "2134458442261926340",
-    "text": "@chrisalbon 🤐",
-    "url": "https://x.com/thsottiaux/status/2134458442261926340",
-    "postCreatedAt": "2026-12-20T01:18:43.000Z"
+    "id": "2134922280706945312",
+    "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
+    "url": "https://x.com/thsottiaux/status/2134922280706945312",
+    "postCreatedAt": "2026-12-21T08:01:51.000Z"
   },
   "latest": {
     "reset": {

@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2134458442261926340",
-  "lastCheckedAt": "2026-12-21T01:59:10.209Z",
-  "lastSuccessAt": "2026-12-21T01:59:10.209Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 899,
+  "sinceId": "2134922280706945312",
+  "lastCheckedAt": "2026-12-21T08:36:24.036Z",
+  "lastSuccessAt": "2026-12-21T08:36:24.036Z",
+  "lastRunStatus": "checked-2-posts",
+  "postsScanned": 901,
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -1485,15 +1485,17 @@
     "2134450547923259663": "3e0884cf6bb9b5abf3fd79f3b7a17c595837cc04cd92a949db2d4abba2232e68",
     "2134450744753549321": "0bee28021dcd32e3f708624494ac1d71c9501f02a01143214e25e2917536829a",
     "2134451829195063562": "04553165f3fd0509ce93c3a2e45b2e38887b727ad79d55895153fef9d8928eb3",
-    "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821"
+    "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821",
+    "2134916389551132815": "784e05548d1d4d753119ca327095f3453231e39deb7c8fd003b45812ec753c4b",
+    "2134922280706945312": "e8dea19735ad659104d0d03f1d42e19f4c853bdce5e8d3ac3cf5f6bde465f4f8"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2134458442261926340",
-    "canonicalId": "2134458442261926340",
-    "text": "@chrisalbon 🤐",
-    "createdAt": "2026-12-20T01:18:43.000Z",
-    "url": "https://x.com/thsottiaux/status/2134458442261926340",
+    "id": "2134922280706945312",
+    "canonicalId": "2134922280706945312",
+    "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
+    "createdAt": "2026-12-21T08:01:51.000Z",
+    "url": "https://x.com/thsottiaux/status/2134922280706945312",
     "media": []
   }
 }
