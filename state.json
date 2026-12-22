@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2134922280706945312",
-  "lastCheckedAt": "2026-12-21T18:11:11.945Z",
-  "lastSuccessAt": "2026-12-21T18:11:11.945Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 901,
+  "sinceId": "2135116346262430156",
+  "lastCheckedAt": "2026-12-22T00:32:06.508Z",
+  "lastSuccessAt": "2026-12-22T00:32:06.508Z",
+  "lastRunStatus": "checked-3-posts",
+  "postsScanned": 904,
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -1487,15 +1487,18 @@
     "2134451829195063562": "04553165f3fd0509ce93c3a2e45b2e38887b727ad79d55895153fef9d8928eb3",
     "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821",
     "2134916389551132815": "784e05548d1d4d753119ca327095f3453231e39deb7c8fd003b45812ec753c4b",
-    "2134922280706945312": "e8dea19735ad659104d0d03f1d42e19f4c853bdce5e8d3ac3cf5f6bde465f4f8"
+    "2134922280706945312": "e8dea19735ad659104d0d03f1d42e19f4c853bdce5e8d3ac3cf5f6bde465f4f8",
+    "2135089029066699053": "ff2c3c45cfc16268eeb96fde87069b9ddf061f015ed58563fa6d00543f520378",
+    "2135089206490013913": "2d40a358b59dbddd0b84c5c001a0598bb08ff767ef4c1b3494d30a37dc5c86db",
+    "2135116346262430156": "453f576a2d71ea6637b667023031e60da3d8c75ed35d234e4116d491467b35b0"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2134922280706945312",
-    "canonicalId": "2134922280706945312",
-    "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
-    "createdAt": "2026-12-21T08:01:51.000Z",
-    "url": "https://x.com/thsottiaux/status/2134922280706945312",
+    "id": "2135116346262430156",
+    "canonicalId": "2135116346262430156",
+    "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
+    "createdAt": "2026-12-21T20:53:00.000Z",
+    "url": "https://x.com/thsottiaux/status/2135116346262430156",
     "media": []
   }
 }
