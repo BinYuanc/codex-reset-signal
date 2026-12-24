@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2135894450614550969",
-  "lastCheckedAt": "2026-12-24T19:29:17.973Z",
-  "lastSuccessAt": "2026-12-24T19:29:17.973Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 930,
+  "sinceId": "2136217819234935272",
+  "lastCheckedAt": "2026-12-24T23:41:46.771Z",
+  "lastSuccessAt": "2026-12-24T23:41:46.771Z",
+  "lastRunStatus": "checked-1-posts",
+  "postsScanned": 931,
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -1516,15 +1516,16 @@
     "2135870320909381660": "e27f47f2a6307430d2f50e8ac12b9bc78257890191823486afba74fc8428f974",
     "2135873593020199358": "1b5f3bfb9d523ae0c4441d2d9e968c65f128c3ea3dc5ef2d19fd667e69cd818f",
     "2135885764068323510": "c8d1410001357ab43bb61dea5ed8c441506d3880d54a02bec4b819eb3dd1588d",
-    "2135894450614550969": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5"
+    "2135894450614550969": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
+    "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2135894450614550969",
-    "canonicalId": "2135894450614550969",
-    "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
-    "createdAt": "2026-12-24T00:24:54.000Z",
-    "url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "id": "2136217819234935272",
+    "canonicalId": "2136217819234935272",
+    "text": "@Lumixlvow @niodev_ Yes",
+    "createdAt": "2026-12-24T21:49:51.000Z",
+    "url": "https://x.com/thsottiaux/status/2136217819234935272",
     "media": []
   }
 }
