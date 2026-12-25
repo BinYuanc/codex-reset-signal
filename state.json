@@ -3,12 +3,39 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2136217819234935272",
-  "lastCheckedAt": "2026-12-25T17:26:38.322Z",
-  "lastSuccessAt": "2026-12-25T17:26:38.322Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 931,
+  "sinceId": "2136554661037646150",
+  "lastCheckedAt": "2026-12-25T22:02:43.443Z",
+  "lastSuccessAt": "2026-12-25T22:02:43.443Z",
+  "lastRunStatus": "checked-4-posts",
+  "postsScanned": 935,
   "matches": [
+    {
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "canonicalId": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "createdAt": "2026-12-25T19:39:35.000Z",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "media": [],
+      "detectedAt": "2026-12-25T22:02:43.442Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
+            "end": null,
+            "evidence": "1pm PST today"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-25T22:02:43.447Z"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
@@ -553,33 +580,6 @@
         }
       ],
       "notifiedAt": "2026-10-11T01:17:24.104Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "deea556e60505c6fff4fc2857a2dc967dd803fbd6102c60704a5bd92ed4e822a",
-      "id": "2109045392684032299",
-      "text": "Global reset by EOD. May the tokens do good things for you.",
-      "createdAt": "2026-10-10T22:16:20.000Z",
-      "url": "https://x.com/thsottiaux/status/2109045392684032299",
-      "media": [],
-      "detectedAt": "2026-10-10T22:17:22.922Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset by EOD",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Global reset by EOD",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-10T22:17:22.931Z",
       "channels": [
         "github-actions"
       ]
@@ -1517,15 +1517,19 @@
     "2135873593020199358": "1b5f3bfb9d523ae0c4441d2d9e968c65f128c3ea3dc5ef2d19fd667e69cd818f",
     "2135885764068323510": "c8d1410001357ab43bb61dea5ed8c441506d3880d54a02bec4b819eb3dd1588d",
     "2135894450614550969": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
-    "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222"
+    "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222",
+    "2136546208084885541": "3a2af0e551133a814aa9a5e09c0a39dc3d34d0d175c6e2007928e991512622aa",
+    "2136546872844271733": "9e98de30849cac1d0404e12db9a052ef222c4be7bec7be7eeac10983e6424788",
+    "2136547424890200433": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+    "2136554661037646150": "079491ea15b2fe5aaf8f4ee0c9847fa282f1b4f6e11d79a8ba8bfeb677ee7bd4"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2136217819234935272",
-    "canonicalId": "2136217819234935272",
-    "text": "@Lumixlvow @niodev_ Yes",
-    "createdAt": "2026-12-24T21:49:51.000Z",
-    "url": "https://x.com/thsottiaux/status/2136217819234935272",
+    "id": "2136554661037646150",
+    "canonicalId": "2136554661037646150",
+    "text": "@ajambrosino @BubbleBrain or so you say",
+    "createdAt": "2026-12-25T20:08:21.000Z",
+    "url": "https://x.com/thsottiaux/status/2136554661037646150",
     "media": []
   }
 }

@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T17:26:38.333Z",
+  "updatedAt": "2026-12-25T22:02:43.456Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T17:26:38.322Z",
-    "lastSuccessAt": "2026-12-25T17:26:38.322Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-25T22:02:43.443Z",
+    "lastSuccessAt": "2026-12-25T22:02:43.443Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2136217819234935272",
-    "text": "@Lumixlvow @niodev_ Yes",
-    "url": "https://x.com/thsottiaux/status/2136217819234935272",
-    "postCreatedAt": "2026-12-24T21:49:51.000Z"
+    "id": "2136554661037646150",
+    "text": "@ajambrosino @BubbleBrain or so you say",
+    "url": "https://x.com/thsottiaux/status/2136554661037646150",
+    "postCreatedAt": "2026-12-25T20:08:21.000Z"
   },
   "latest": {
     "reset": {
-      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
-      "id": "2134162240869916889",
-      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
-      "postCreatedAt": "2026-12-19T05:41:43.000Z",
-      "detectedAt": "2026-12-19T09:01:49.753Z",
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "postCreatedAt": "2026-12-25T19:39:35.000Z",
+      "detectedAt": "2026-12-25T22:02:43.442Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Reset landing tomorrow by 4pm PST",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
             "end": null,
-            "evidence": "Reset landing tomorrow by 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "1pm PST today"
           }
         }
       ],
@@ -67,6 +66,29 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "postCreatedAt": "2026-12-25T19:39:35.000Z",
+      "detectedAt": "2026-12-25T22:02:43.442Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
+            "end": null,
+            "evidence": "1pm PST today"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
@@ -528,30 +550,6 @@
             "end": "2026-10-12T07:13:54.000Z",
             "evidence": "The day",
             "note": "按配置假设原文时区为 America/Los_Angeles"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "deea556e60505c6fff4fc2857a2dc967dd803fbd6102c60704a5bd92ed4e822a",
-      "id": "2109045392684032299",
-      "text": "Global reset by EOD. May the tokens do good things for you.",
-      "url": "https://x.com/thsottiaux/status/2109045392684032299",
-      "postCreatedAt": "2026-10-10T22:16:20.000Z",
-      "detectedAt": "2026-10-10T22:17:22.922Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset by EOD",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Global reset by EOD",
-            "note": "原文没有可确定的时间"
           }
         }
       ],
