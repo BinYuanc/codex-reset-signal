@@ -3,16 +3,43 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2136554661037646150",
-  "lastCheckedAt": "2026-12-25T22:02:43.443Z",
-  "lastSuccessAt": "2026-12-25T22:02:43.443Z",
-  "lastRunStatus": "checked-4-posts",
-  "postsScanned": 935,
+  "sinceId": "2136607024532292070",
+  "lastCheckedAt": "2026-12-26T02:12:30.836Z",
+  "lastSuccessAt": "2026-12-26T02:12:30.836Z",
+  "lastRunStatus": "checked-2-posts",
+  "postsScanned": 937,
   "matches": [
+    {
+      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
+      "id": "2136595292728484104",
+      "canonicalId": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "createdAt": "2026-12-25T22:49:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "media": [],
+      "detectedAt": "2026-12-26T02:12:30.836Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Second reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-26T02:12:30.839Z"
+    },
     {
       "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
       "id": "2136547424890200433",
-      "canonicalId": "2136547424890200433",
       "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
       "createdAt": "2026-12-25T19:39:35.000Z",
       "url": "https://x.com/thsottiaux/status/2136547424890200433",
@@ -31,10 +58,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-25T22:02:43.447Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-25T22:02:43.447Z"
+      ]
     },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -553,33 +580,6 @@
         }
       ],
       "notifiedAt": "2026-10-11T04:02:34.430Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "abca362ee0544431ccd2bfa33bf8f109ce8b25e2e2278b68f226033103c32626",
-      "id": "2109090080497508356",
-      "text": "The day we reach perfection it will be resets from there onwards",
-      "createdAt": "2026-10-11T01:13:54.000Z",
-      "url": "https://x.com/thsottiaux/status/2109090080497508356",
-      "media": [],
-      "detectedAt": "2026-10-11T01:17:24.100Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "scheduled",
-          "evidence": "The day we reach perfection it will be resets from there onwards",
-          "time": {
-            "kind": "date",
-            "start": "2026-10-11T07:13:54.000Z",
-            "end": "2026-10-12T07:13:54.000Z",
-            "evidence": "The day",
-            "note": "按配置假设原文时区为 America/Los_Angeles"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-11T01:17:24.104Z",
       "channels": [
         "github-actions"
       ]
@@ -1521,15 +1521,17 @@
     "2136546208084885541": "3a2af0e551133a814aa9a5e09c0a39dc3d34d0d175c6e2007928e991512622aa",
     "2136546872844271733": "9e98de30849cac1d0404e12db9a052ef222c4be7bec7be7eeac10983e6424788",
     "2136547424890200433": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
-    "2136554661037646150": "079491ea15b2fe5aaf8f4ee0c9847fa282f1b4f6e11d79a8ba8bfeb677ee7bd4"
+    "2136554661037646150": "079491ea15b2fe5aaf8f4ee0c9847fa282f1b4f6e11d79a8ba8bfeb677ee7bd4",
+    "2136595292728484104": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
+    "2136607024532292070": "28e904716fabe9a933d14812c176a196279493721819bcfd502b6faede5e3303"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2136554661037646150",
-    "canonicalId": "2136554661037646150",
-    "text": "@ajambrosino @BubbleBrain or so you say",
-    "createdAt": "2026-12-25T20:08:21.000Z",
-    "url": "https://x.com/thsottiaux/status/2136554661037646150",
+    "id": "2136607024532292070",
+    "canonicalId": "2136607024532292070",
+    "text": "@KinderDev I think someone must be paying him",
+    "createdAt": "2026-12-25T23:36:25.000Z",
+    "url": "https://x.com/thsottiaux/status/2136607024532292070",
     "media": []
   }
 }

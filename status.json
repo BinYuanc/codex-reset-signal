@@ -1,38 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T22:02:43.456Z",
+  "updatedAt": "2026-12-26T02:12:30.848Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T22:02:43.443Z",
-    "lastSuccessAt": "2026-12-25T22:02:43.443Z",
-    "lastRunStatus": "checked-4-posts"
+    "lastCheckedAt": "2026-12-26T02:12:30.836Z",
+    "lastSuccessAt": "2026-12-26T02:12:30.836Z",
+    "lastRunStatus": "checked-2-posts"
   },
   "latestObservedPost": {
-    "id": "2136554661037646150",
-    "text": "@ajambrosino @BubbleBrain or so you say",
-    "url": "https://x.com/thsottiaux/status/2136554661037646150",
-    "postCreatedAt": "2026-12-25T20:08:21.000Z"
+    "id": "2136607024532292070",
+    "text": "@KinderDev I think someone must be paying him",
+    "url": "https://x.com/thsottiaux/status/2136607024532292070",
+    "postCreatedAt": "2026-12-25T23:36:25.000Z"
   },
   "latest": {
     "reset": {
-      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
-      "id": "2136547424890200433",
-      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-      "url": "https://x.com/thsottiaux/status/2136547424890200433",
-      "postCreatedAt": "2026-12-25T19:39:35.000Z",
-      "detectedAt": "2026-12-25T22:02:43.442Z",
+      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
+      "id": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postCreatedAt": "2026-12-25T22:49:48.000Z",
+      "detectedAt": "2026-12-26T02:12:30.836Z",
       "events": [
         {
           "type": "reset",
-          "status": "scheduled",
-          "evidence": "Reset lands before 1pm PST today",
+          "status": "announced",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
           "time": {
-            "kind": "exact",
-            "start": "2026-12-25T21:00:00.000Z",
+            "kind": "unknown",
+            "start": null,
             "end": null,
-            "evidence": "1pm PST today"
+            "evidence": "Second reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
           }
         }
       ],
@@ -66,6 +67,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
+      "id": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postCreatedAt": "2026-12-25T22:49:48.000Z",
+      "detectedAt": "2026-12-26T02:12:30.836Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Second reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
       "id": "2136547424890200433",
@@ -526,30 +551,6 @@
             "end": null,
             "evidence": "Put the reset in the bag",
             "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "abca362ee0544431ccd2bfa33bf8f109ce8b25e2e2278b68f226033103c32626",
-      "id": "2109090080497508356",
-      "text": "The day we reach perfection it will be resets from there onwards",
-      "url": "https://x.com/thsottiaux/status/2109090080497508356",
-      "postCreatedAt": "2026-10-11T01:13:54.000Z",
-      "detectedAt": "2026-10-11T01:17:24.100Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "scheduled",
-          "evidence": "The day we reach perfection it will be resets from there onwards",
-          "time": {
-            "kind": "date",
-            "start": "2026-10-11T07:13:54.000Z",
-            "end": "2026-10-12T07:13:54.000Z",
-            "evidence": "The day",
-            "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
       ],

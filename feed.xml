@@ -4,8 +4,21 @@
     <title>Codex Reset Signal · @thsottiaux</title>
     <link>https://x.com/thsottiaux</link>
     <description>Actionable reset and bank-credit signals detected by codex-reset-signal.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 22:02:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:12:30 GMT</lastBuildDate>
     <generator>codex-reset-signal</generator>
+    <item>
+      <guid isPermaLink="false">2136595292728484104:reset</guid>
+      <title>Reset · announced · @thsottiaux</title>
+      <link>https://x.com/thsottiaux/status/2136595292728484104</link>
+      <pubDate>Fri, 25 Dec 2026 22:49:48 GMT</pubDate>
+      <category>reset</category>
+      <description>Reset · announced
+Timing: Second reset landing tomorrow by 4pm PST
+Note: 同一事件包含多个时间，需要核对原文
+Evidence: Second reset landing tomorrow by 4pm PST
+
+Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.</description>
+    </item>
     <item>
       <guid isPermaLink="false">2136547424890200433:reset</guid>
       <title>Reset · scheduled · @thsottiaux</title>
@@ -141,19 +154,6 @@ Note: 原文没有可确定的时间
 Evidence: Put the reset in the bag
 
 Put the reset in the bag. All propagated.</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">2109090080497508356:reset</guid>
-      <title>Reset · scheduled · @thsottiaux</title>
-      <link>https://x.com/thsottiaux/status/2109090080497508356</link>
-      <pubDate>Sun, 11 Oct 2026 01:13:54 GMT</pubDate>
-      <category>reset</category>
-      <description>Reset · scheduled
-Time: 2026-10-11T07:13:54.000Z → 2026-10-12T07:13:54.000Z
-Note: 按配置假设原文时区为 America/Los_Angeles
-Evidence: The day we reach perfection it will be resets from there onwards
-
-The day we reach perfection it will be resets from there onwards</description>
     </item>
   </channel>
 </rss>
