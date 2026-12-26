@@ -3,16 +3,15 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2136607024532292070",
-  "lastCheckedAt": "2026-12-26T02:12:30.836Z",
-  "lastSuccessAt": "2026-12-26T02:12:30.836Z",
-  "lastRunStatus": "checked-2-posts",
-  "postsScanned": 937,
+  "sinceId": "2136714611739308541",
+  "lastCheckedAt": "2026-12-26T08:39:26.502Z",
+  "lastSuccessAt": "2026-12-26T08:39:26.502Z",
+  "lastRunStatus": "checked-3-posts",
+  "postsScanned": 940,
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
       "id": "2136595292728484104",
-      "canonicalId": "2136595292728484104",
       "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
       "createdAt": "2026-12-25T22:49:48.000Z",
       "url": "https://x.com/thsottiaux/status/2136595292728484104",
@@ -32,10 +31,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-26T02:12:30.839Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-26T02:12:30.839Z"
+      ]
     },
     {
       "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
@@ -1523,15 +1522,18 @@
     "2136547424890200433": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
     "2136554661037646150": "079491ea15b2fe5aaf8f4ee0c9847fa282f1b4f6e11d79a8ba8bfeb677ee7bd4",
     "2136595292728484104": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
-    "2136607024532292070": "28e904716fabe9a933d14812c176a196279493721819bcfd502b6faede5e3303"
+    "2136607024532292070": "28e904716fabe9a933d14812c176a196279493721819bcfd502b6faede5e3303",
+    "2136700390423064813": "de9457751394cf10985a7b7cdeb0cd09fcb4bd08846afb04c080ce2f6a81a212",
+    "2136700672422650068": "363e080507ee2abfd4c3f64a1c1321d4d8bcfa5b0abf0ada4120df05fc694cdb",
+    "2136714611739308541": "f8e38f9b50e9fd23e1832ab7f2981070b96f18d630dad9232629ee5c4029dfee"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2136607024532292070",
-    "canonicalId": "2136607024532292070",
-    "text": "@KinderDev I think someone must be paying him",
-    "createdAt": "2026-12-25T23:36:25.000Z",
-    "url": "https://x.com/thsottiaux/status/2136607024532292070",
+    "id": "2136714611739308541",
+    "canonicalId": "2136714611739308541",
+    "text": "@zhoushuijie @kimmonismus Watch me",
+    "createdAt": "2026-12-26T06:43:56.000Z",
+    "url": "https://x.com/thsottiaux/status/2136714611739308541",
     "media": []
   }
 }
