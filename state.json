@@ -4,15 +4,14 @@
   "keyword": "reset",
   "userId": "1953337039510003712",
   "sinceId": "2137032230476333092",
-  "lastCheckedAt": "2026-12-27T08:54:48.217Z",
-  "lastSuccessAt": "2026-12-27T08:54:48.217Z",
-  "lastRunStatus": "checked-12-posts",
+  "lastCheckedAt": "2026-12-27T15:48:43.223Z",
+  "lastSuccessAt": "2026-12-27T15:48:43.223Z",
+  "lastRunStatus": "checked-0-posts",
   "postsScanned": 952,
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
-      "canonicalId": "2136995950824673692",
       "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
       "createdAt": "2026-12-27T01:21:52.000Z",
       "url": "https://x.com/thsottiaux/status/2136995950824673692",
@@ -31,10 +30,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-27T08:54:48.223Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-27T08:54:48.223Z"
+      ]
     },
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
