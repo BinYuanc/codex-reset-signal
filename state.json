@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2137032230476333092",
-  "lastCheckedAt": "2026-12-27T23:50:57.676Z",
-  "lastSuccessAt": "2026-12-27T23:50:57.676Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 952,
+  "sinceId": "2137338978378641753",
+  "lastCheckedAt": "2026-12-28T12:09:13.370Z",
+  "lastSuccessAt": "2026-12-28T12:09:13.370Z",
+  "lastRunStatus": "checked-1-posts",
+  "postsScanned": 953,
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
@@ -1536,15 +1536,16 @@
     "2136995950824673692": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
     "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
     "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
-    "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d"
+    "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
+    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2137032230476333092",
-    "canonicalId": "2137032230476333092",
-    "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
-    "createdAt": "2026-12-27T03:46:02.000Z",
-    "url": "https://x.com/thsottiaux/status/2137032230476333092",
+    "id": "2137338978378641753",
+    "canonicalId": "2137338978378641753",
+    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+    "createdAt": "2026-12-28T00:04:56.000Z",
+    "url": "https://x.com/thsottiaux/status/2137338978378641753",
     "media": []
   }
 }
