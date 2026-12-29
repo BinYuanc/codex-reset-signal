@@ -3,12 +3,67 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2137338978378641753",
-  "lastCheckedAt": "2026-12-28T22:21:41.043Z",
-  "lastSuccessAt": "2026-12-28T22:21:41.043Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 953,
+  "sinceId": "2137718503365054966",
+  "lastCheckedAt": "2026-12-29T04:16:50.407Z",
+  "lastSuccessAt": "2026-12-29T04:16:50.407Z",
+  "lastRunStatus": "checked-4-posts",
+  "postsScanned": 957,
   "matches": [
+    {
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "canonicalId": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "createdAt": "2026-12-29T00:58:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "media": [],
+      "detectedAt": "2026-12-29T04:16:50.407Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
+          "time": {
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T04:16:50.420Z"
+    },
+    {
+      "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+      "id": "2137685978311720999",
+      "canonicalId": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "createdAt": "2026-12-28T23:03:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "media": [],
+      "detectedAt": "2026-12-29T04:16:50.249Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-29T00:00:00.000Z",
+            "end": null,
+            "evidence": "4pm PST"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T04:16:50.413Z"
+    },
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
@@ -524,60 +579,6 @@
         }
       ],
       "notifiedAt": "2026-10-13T05:07:26.122Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "b67fd59b479a6010d7bf14dcd27b877ed837898b135d1997697b6e882227239e",
-      "id": "2109812360596865224",
-      "text": "Global reset landing by EOD PST time. Enjoy",
-      "createdAt": "2026-10-13T01:03:59.000Z",
-      "url": "https://x.com/thsottiaux/status/2109812360596865224",
-      "media": [],
-      "detectedAt": "2026-10-13T01:07:25.822Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset landing by EOD PST time",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Global reset landing by EOD PST time",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-13T01:07:25.833Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "ca823a56be82e9b5268af58b19074f5b9beef0c85b5ef480343d9f8c60ef16c8",
-      "id": "2109812216212099456",
-      "text": "Day 8/ Reset",
-      "createdAt": "2026-10-13T01:03:25.000Z",
-      "url": "https://x.com/thsottiaux/status/2109812216212099456",
-      "media": [],
-      "detectedAt": "2026-10-13T01:07:25.796Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Day 8/ Reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Day 8/ Reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-13T01:07:25.828Z",
       "channels": [
         "github-actions"
       ]
@@ -1537,15 +1538,19 @@
     "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
     "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
     "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
-    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd"
+    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd",
+    "2137685978311720999": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+    "2137714741552595054": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+    "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
+    "2137718503365054966": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2137338978378641753",
-    "canonicalId": "2137338978378641753",
-    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
-    "createdAt": "2026-12-28T00:04:56.000Z",
-    "url": "https://x.com/thsottiaux/status/2137338978378641753",
+    "id": "2137718503365054966",
+    "canonicalId": "2137718503365054966",
+    "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+    "createdAt": "2026-12-29T01:13:02.000Z",
+    "url": "https://x.com/thsottiaux/status/2137718503365054966",
     "media": []
   }
 }

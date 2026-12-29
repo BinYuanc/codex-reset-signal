@@ -1,38 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:21:41.050Z",
+  "updatedAt": "2026-12-29T04:16:50.432Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-28T22:21:41.043Z",
-    "lastSuccessAt": "2026-12-28T22:21:41.043Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-29T04:16:50.407Z",
+    "lastSuccessAt": "2026-12-29T04:16:50.407Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2137338978378641753",
-    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
-    "url": "https://x.com/thsottiaux/status/2137338978378641753",
-    "postCreatedAt": "2026-12-28T00:04:56.000Z"
+    "id": "2137718503365054966",
+    "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+    "url": "https://x.com/thsottiaux/status/2137718503365054966",
+    "postCreatedAt": "2026-12-29T01:13:02.000Z"
   },
   "latest": {
     "reset": {
-      "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
-      "id": "2136995950824673692",
-      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
-      "url": "https://x.com/thsottiaux/status/2136995950824673692",
-      "postCreatedAt": "2026-12-27T01:21:52.000Z",
-      "detectedAt": "2026-12-27T08:54:48.216Z",
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "postCreatedAt": "2026-12-29T00:58:05.000Z",
+      "detectedAt": "2026-12-29T04:16:50.407Z",
       "events": [
         {
           "type": "reset",
-          "status": "completed",
-          "evidence": "Plus reset got a bit stuck, but done now",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
           "time": {
-            "kind": "exact",
-            "start": "2026-12-27T01:21:52.000Z",
-            "end": null,
-            "evidence": "now"
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
       ],
@@ -66,6 +67,53 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "postCreatedAt": "2026-12-29T00:58:05.000Z",
+      "detectedAt": "2026-12-29T04:16:50.407Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
+          "time": {
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
+    {
+      "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+      "id": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "postCreatedAt": "2026-12-28T23:03:48.000Z",
+      "detectedAt": "2026-12-29T04:16:50.249Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-29T00:00:00.000Z",
+            "end": null,
+            "evidence": "4pm PST"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
@@ -501,54 +549,6 @@
             "end": null,
             "evidence": "What would you like with your side of reset? It's done",
             "note": "讨论、请求、弱判断或否定，不代表已确认的重置"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "b67fd59b479a6010d7bf14dcd27b877ed837898b135d1997697b6e882227239e",
-      "id": "2109812360596865224",
-      "text": "Global reset landing by EOD PST time. Enjoy",
-      "url": "https://x.com/thsottiaux/status/2109812360596865224",
-      "postCreatedAt": "2026-10-13T01:03:59.000Z",
-      "detectedAt": "2026-10-13T01:07:25.822Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset landing by EOD PST time",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Global reset landing by EOD PST time",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "ca823a56be82e9b5268af58b19074f5b9beef0c85b5ef480343d9f8c60ef16c8",
-      "id": "2109812216212099456",
-      "text": "Day 8/ Reset",
-      "url": "https://x.com/thsottiaux/status/2109812216212099456",
-      "postCreatedAt": "2026-10-13T01:03:25.000Z",
-      "detectedAt": "2026-10-13T01:07:25.796Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Day 8/ Reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Day 8/ Reset",
-            "note": "未形成明确的重置承诺或完成确认"
           }
         }
       ],

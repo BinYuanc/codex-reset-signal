@@ -4,8 +4,33 @@
     <title>Codex Reset Signal · @thsottiaux</title>
     <link>https://x.com/thsottiaux</link>
     <description>Actionable reset and bank-credit signals detected by codex-reset-signal.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 22:21:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:16:50 GMT</lastBuildDate>
     <generator>codex-reset-signal</generator>
+    <item>
+      <guid isPermaLink="false">2137714741552595054:reset</guid>
+      <title>Reset · scheduled · @thsottiaux</title>
+      <link>https://x.com/thsottiaux/status/2137714741552595054</link>
+      <pubDate>Tue, 29 Dec 2026 00:58:05 GMT</pubDate>
+      <category>reset</category>
+      <description>Reset · scheduled
+Time: 2026-12-29T08:58:05.000Z → 2026-12-30T08:58:05.000Z
+Note: 按配置假设原文时区为 America/Los_Angeles
+Evidence: @mgeorgi We will reset again tomorrow
+
+@mgeorgi We will reset again tomorrow</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">2137685978311720999:reset</guid>
+      <title>Reset · scheduled · @thsottiaux</title>
+      <link>https://x.com/thsottiaux/status/2137685978311720999</link>
+      <pubDate>Mon, 28 Dec 2026 23:03:48 GMT</pubDate>
+      <category>reset</category>
+      <description>Reset · scheduled
+Time: 2026-12-29T00:00:00.000Z
+Evidence: We thought about shipping some spyware, but instead we&apos;re going to stick to the script and ship a reset by 4pm PST
+
+We thought about shipping some spyware, but instead we&apos;re going to stick to the script and ship a reset by 4pm PST. Enjoy.</description>
+    </item>
     <item>
       <guid isPermaLink="false">2136995950824673692:reset</guid>
       <title>Reset · completed · @thsottiaux</title>
@@ -140,19 +165,6 @@ Note: 按配置假设原文时区为 America/Los_Angeles
 Evidence: We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31
 
 To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">2109812360596865224:reset</guid>
-      <title>Reset · announced · @thsottiaux</title>
-      <link>https://x.com/thsottiaux/status/2109812360596865224</link>
-      <pubDate>Tue, 13 Oct 2026 01:03:59 GMT</pubDate>
-      <category>reset</category>
-      <description>Reset · announced
-Timing: Global reset landing by EOD PST time
-Note: 原文没有可确定的时间
-Evidence: Global reset landing by EOD PST time
-
-Global reset landing by EOD PST time. Enjoy</description>
     </item>
   </channel>
 </rss>
