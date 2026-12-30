@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2138187410047631381",
-  "lastCheckedAt": "2026-12-30T08:26:32.488Z",
-  "lastSuccessAt": "2026-12-30T08:26:32.488Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 965,
+  "sinceId": "2138396989427707926",
+  "lastCheckedAt": "2026-12-30T22:16:24.697Z",
+  "lastSuccessAt": "2026-12-30T22:16:24.697Z",
+  "lastRunStatus": "checked-4-posts",
+  "postsScanned": 969,
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -1548,15 +1548,19 @@
     "2138087855608275015": "22bcd4f27dcc3cafd12886aacc1dcc26c9bbb2b479604c7251beb23381f10e8c",
     "2138183421675569180": "a32e25d80d219ad5301b244a626132a7105fffcaf02a957c7767c7947c3ef5cb",
     "2138184585750180332": "92d37eada460e333e21ad97c3516d3d33c79d17fd516fa2d50f240cc966140bf",
-    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc"
+    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc",
+    "2138391202001297668": "e92c08abcf5bf48758c0a19e62db05e97197477cdd8c9d40859d3757931bf4c6",
+    "2138391633905508386": "a6ca3e434b7f40fd166d9da359df4648fd087cd662f9799b4da78b6266901088",
+    "2138392508099121291": "69a5dfeae3a30ae006dcfbd86f33aeb4939be113ea4dce59f453ecf3a5a13556",
+    "2138396989427707926": "552e65ff313bebb90459a08f1cb13a7d34483f253dc893fe6ea81b8105a60bfe"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2138187410047631381",
-    "canonicalId": "2138187410047631381",
-    "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
-    "createdAt": "2026-12-30T08:16:18.000Z",
-    "url": "https://x.com/thsottiaux/status/2138187410047631381",
+    "id": "2138396989427707926",
+    "canonicalId": "2138396989427707926",
+    "text": "@RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.",
+    "createdAt": "2026-12-30T22:09:06.000Z",
+    "url": "https://x.com/thsottiaux/status/2138396989427707926",
     "media": []
   }
 }
